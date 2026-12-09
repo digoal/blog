@@ -19,6 +19,7 @@ digoal(德哥)
 - B站开设有[<开慧社>](https://space.bilibili.com/310191812/channel/detail?cid=191242&ctype=0)、[<德说>](https://space.bilibili.com/310191812/channel/detail?cid=198648&ctype=0)、[<重新发现PG之美>](https://space.bilibili.com/310191812/channel/detail?cid=188682&ctype=0)、[<发现PolarDB之美>](https://space.bilibili.com/310191812/channel/detail?cid=201348&ctype=0)、[<DB吐槽会>](https://space.bilibili.com/310191812/channel/seriesdetail?sid=238117&ctype=0)、[<每天5分钟PG聊通透>](https://space.bilibili.com/310191812/channel/seriesdetail?sid=582141&ctype=0)等专栏。
 - `digoal德哥` 公众号与视频号主理人 
 - `https://github.com/digoal/blog` 项目主理人 
+- Agent 本体 (`https://github.com/digoal/agent-body` 开源项目创始人
   
 ```
 简短介绍

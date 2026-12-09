@@ -10,6 +10,7 @@ digoal(德哥)
     - 《太上感应篇》祸福无门，唯人自召。善恶之报，如影随形。
 - 天上的繁星, 海边的沙粒.  
 - PostgreSQL 中国社区发起人之一。负责PostgreSQL数据库在中国的技术落地与推广、人才培养。          
+- 数据库开源发展联盟(简称 COSDA)理事成员
 - 中国开源软件推进联盟PostgreSQL分会，特聘资深领域专家。         
 - [中国信息通信研究院主办、中国通信标准化协会支持的"OSCAR云计算开源产业大会"评选：2018届OSCAR开源尖峰人物之一](../201803/20180322_12.md)    
 - 阿里云数据库首席专家团队[成员](aliyun_shouxi_db_service.png)，提供[数据库首席专家服务](https://www.aliyun.com/service/chiefexpert/database)。    
@@ -28,7 +29,7 @@ digoal(德哥)
 title:
 zzz(digoal, 德哥):
 PostgreSQL 中国社区发起人之一
-[agent-steward (Agent 大管家）](https://github.com/digoal/agent-steward) 开源项目创始人
+[agent-body (Agent 本体）](https://github.com/digoal/agent-body) 开源项目创始人
 数据库开源发展联盟(简称 COSDA)理事成员
 中国开源软件推进联盟PostgreSQL分会特聘资深领域专家
 中国开源软件推进联盟PostgreSQL分会ACED
